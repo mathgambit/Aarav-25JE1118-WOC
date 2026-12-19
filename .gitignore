@@ -1,0 +1,6 @@
+data/train_linear.csv
+data/test_linear.csv
+data/train_binary.csv
+data/test_binary.csv
+data/train_multi_class.csv
+data/test_multi_class.csv
